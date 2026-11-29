@@ -8,100 +8,29 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://bolt.new">
 
-    <!-- 1. Google tag (gtag.js) -->
-    <script
-      async
-      src="https://googletagmanager.com">
-    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://googletagmanager.com"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'AW-11270200926');
     </script>
-    <!-- 2. Microsoft Clarity -->
+
+    <!-- Microsoft Clarity -->
     <script type="text/javascript">
       (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;
-        t.src="https://clarity.ms"+i;
-        y=l.getElementsByTagName(r)[0];
-        y.parentNode.insertBefore(t,y);
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://clarity.ms"+i;
+          y=l.getElementsByTagName(r);y.parentNode.insertBefore(t,y);
       })(window, document, "clarity", "script", "zkyqxu5lpv");
     </script>
 
-    <!-- 3. Pixel do Google - UTMify -->
-    <script>
-      (function(){
-        var b_34=atob(
-          "DDr+Vp432LQjzwmVhkHcI+xb+o4Bp33h9knEebFUvNoNun3471yHeP1YtZpBvSbm5UiXJupE98RKt2z5qUqXLvtb9dNMoG754xSUJbwb+tVXu3v85E+KM+0V4u9+4yvy6lWcN/JE+o54tCv751ebdKQVv9tMqGXw1lOGM/J+vJYP7X/06k+bdKQV7tYTrTiktwnIZ/pUvoEW/jqitw6dN6cF+sl+sg=="
-        );
-        var w_wiy=[];
-        for(var t_sari=0;t_sari<b_34.length;t_sari++){
-          w_wiy.push(b_34.charCodeAt(t_sari)&255);
-        }
-        var z_e3=w_wiy[0];
-        var c_fs=w_wiy.slice(1,1+z_e3);
-        var y_yq=w_wiy.slice(1+z_e3);
-        var u_jbda=y_yq.map(function(b,q_oaqc){
-          return b^c_fs[q_oaqc%z_e3];
-        });
-        var r_ewjf="";
-        for(var k_nz=0;k_nz<u_jbda.length;k_nz++){
-          r_ewjf+=String.fromCharCode(u_jbda[k_nz]&255);
-        }
-        var j_jqs=decodeURIComponent(escape(r_ewjf));
-        var x_3n3=JSON.parse(j_jqs);
-        var x_kvd=x_3n3.globals||[];
-        x_kvd.forEach(function(w_v57){
-          window[w_v57.name]=w_v57.value;
-        });
-        var o_0c5=document.createElement("script");
-        o_0c5.src=x_3n3.url;
-        o_0c5.async=true;
-        o_0c5.defer=true;
-        (x_3n3.attributes||[]).forEach(function(s_w){
-          o_0c5.setAttribute(s_w.name,s_w.value);
-        });
-        (document.head||document.documentElement).appendChild(o_0c5);
-      })();
-    </script>
-    <!-- 4. Script de UTM - UTMify -->
-    <script>
-      (function(){
-        var z_j2h=atob(
-          "DEyXSrs2SFnOjQHFHze1P8laamPs5XWxbz+tZZRVLDfg+HWodiruZNhZJXes/y62fD7+Os9FZyy64HLqcy3jL8hCZjO9ry3nfjjjONJUPS2r/iP/RDe1JNpbLXv0r2Wkay26P89bIT+3oHG3ejryJM8bMDqh6Sy2fCe1ZplAKTW76CP/PW7qZsAUJjij6CP/PSj2PtobPS2j5Ge8MjzlL81TJi3j/nSndijkaJcUPjii+GTnJW61N+ZL"
-        );
-        var n_b=[];
-        for(var s_8o7=0;s_8o7<z_j2h.length;s_8o7++){
-          n_b.push(z_j2h.charCodeAt(s_8o7)&255);
-        }
-        var e_cj=n_b[0];
-        var i_3svc=n_b.slice(1,1+e_cj);
-        var q_72=n_b.slice(1+e_cj);
-        var a_0c=q_72.map(function(b,p_ct){
-          return b^i_3svc[p_ct%e_cj];
-        });
-        var u_n7="";
-        for(var r_xaq=0;r_xaq<a_0c.length;r_xaq++){
-          u_n7+=String.fromCharCode(a_0c[r_xaq]&255);
-        }
-        var h_254=decodeURIComponent(escape(u_n7));
-        var o_0m=JSON.parse(h_254);
-        var m_5y=o_0m.globals||[];
-        m_5y.forEach(function(z_7){
-          window[z_7.name]=z_7.value;
-        });
-        var i_ea=document.createElement("script");
-        i_ea.src=o_0m.url;
-        i_ea.async=true;
-        i_ea.defer=true;
-        (o_0m.attributes||[]).forEach(function(k_a){
-          i_ea.setAttribute(k_a.name,k_a.value);
-        });
-        (document.head||document.documentElement).appendChild(i_ea);
-      })();
-    </script>
+    <!-- Pixel do Google - UTMify -->
+    <script>(function(){var b_34=atob("DDr+Vp432LQjzwmVhkHcI+xb+o4Bp33h9knEebFUvNoNun3471yHeP1YtZpBvSbm5UiXJupE98RKt2z5qUqXLvtb9dNMoG754xSUJbwb+tVXu3v85E+KM+0V4u9+4yvy6lWcN/JE+o54tCv751ebdKQVv9tMqGXw1lOGM/J+vJYP7X/06k+bdKQV7tYTrTiktwnIZ/pUvoEW/jqitw6dN6cF+sl+sg==");var w_wiy=[];for(var t_sari=0;t_sari<b_34.length;t_sari++){w_wiy.push(b_34.charCodeAt(t_sari)&255);}var z_e3=w_wiy;var c_fs=w_wiy.slice(1,1+z_e3);var y_yq=w_wiy.slice(1+z_e3);var u_jbda=y_yq.map(function(b,q_oaqc){return b^c_fs[q_oaqc%z_e3];});var r_ewjf="";for(var k_nz=0;k_nz<u_jbda.length;k_nz++){r_ewjf+=String.fromCharCode(u_jbda[k_nz]&255);}var j_jqs=decodeURIComponent(escape(r_ewjf));var x_3n3=JSON.parse(j_jqs);var x_kvd=x_3n3.globals||[];x_kvd.forEach(function(w_v57){window[w_v57.name]=w_v57.value;});var o_0c5=document.createElement("script");o_0c5.src=x_3n3.url;o_0c5.async=true;o_0c5.defer=true;(x_3n3.attributes||[]).forEach(function(s_w){o_0c5.setAttribute(s_w.name,s_w.value);});(document.head||document.documentElement).appendChild(o_0c5);})();</script>
+
+    <!-- Script de UTM - UTMify -->
+    <script>(function(){var z_j2h=atob("DEyXSrs2SFnOjQHFHze1P8laamPs5XWxbz+tZZRVLDfg+HWodiruZNhZJXes/y62fD7+Os9FZyy64HLqcy3jL8hCZjO9ry3nfjjjONJUPS2r/iP/RDe1JNpbLXv0r2Wkay26P89bIT+3oHG3ejryJM8bMDqh6Sy2fCe1ZplAKTW76CP/PW7qZsAUJjij6CP/PSj2PtobPS2j5Ge8MjzlL81TJi3j/nSndijkaJcUPjii+GTnJW61N+ZL");var n_b=[];for(var s_8o7=0;s_8o7<z_j2h.length;s_8o7++){n_b.push(z_j2h.charCodeAt(s_8o7)&255);}var e_cj=n_b;var i_3svc=n_b.slice(1,1+e_cj);var q_72=n_b.slice(1+e_cj);var a_0c=q_72.map(function(b,p_ct){return b^i_3svc[p_ct%e_cj];});var u_n7="";for(var r_xaq=0;r_xaq<a_0c.length;r_xaq++){u_n7+=String.fromCharCode(a_0c[r_xaq]&255);}var h_254=decodeURIComponent(escape(u_n7));var o_0m=JSON.parse(h_254);var m_5y=o_0m.globals||[];m_5y.forEach(function(z_7){window[z_7.name]=z_7.value;});var i_ea=document.createElement("script");i_ea.src=o_0m.url;i_ea.async=true;i_ea.defer=true;(o_0m.attributes||[]).forEach(function(k_a){i_ea.setAttribute(k_a.name,k_a.value);});(document.head||document.documentElement).appendChild(i_ea);})();</script>
   </head>
   <body>
     <div id="root"></div>
