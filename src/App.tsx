@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
-const LINK_127 = "https://logzz.com.br";
-const LINK_97 = "https://logzz.com.br";
+const LINK_127 = "https://entrega.logzz.com.br/pay/memprrx47/vdzve-oferta-relampago";
+const LINK_97 = "https://entrega.logzz.com.br/pay/memprrx47/promocao-de-hj";
 const ENTREGAS = [
   { nome: "Marcos R. (São Paulo - SP)", qtd: "2 potes entregues", tempo: "há 2 minutos" },
   { nome: "Cláudia M. (Campinas - SP)", qtd: "1 pote entregue", tempo: "há 4 minutos" },
